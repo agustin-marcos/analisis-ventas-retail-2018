@@ -63,7 +63,3 @@ cd analisis-ventas-retail-2018
 pip install -r requirements.txt
 jupyter notebook notebooks/01_eda_ventas_retail.ipynb
 ```
-
-## Autor
-
-[completar: tu nombre] · [completar: LinkedIn / email]
