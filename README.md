@@ -17,7 +17,6 @@ Análisis exploratorio (EDA) de ~51.000 líneas de venta de un comercio online d
 ## Datos
 
 - Archivo: [`data/retail_sales.csv`](data/retail_sales.csv) — 51.290 filas × 16 columnas (fecha, cliente, género, dispositivo, categoría, producto, ventas, cantidad, descuento, ganancia, costo de envío, prioridad y método de pago).
-- Fuente: [completar: link de la fuente y licencia del dataset]
 - Supuesto: `Sales` y `Profit` son valores **por unidad**, por lo que los totales se calculan como valor × `Quantity`.
 - Limpieza: se eliminaron 8 filas con nulos y 2 con valores inconsistentes (`Aging` = 10,5 y método de pago `not_defined`). Quedaron 51.280 filas (99,98 %).
 
@@ -44,10 +43,10 @@ Análisis exploratorio (EDA) de ~51.000 líneas de venta de un comercio online d
 
 ## Recomendaciones
 
-- Priorizar el stock y la comunicación de Fashion, la categoría más rentable.
-- Reforzar inventario y campañas antes de mayo, julio y noviembre; usar febrero para promociones de rotación.
+- Priorizar el stock y la promocion de productos Fashion, la categoría más rentable.
+- Reforzar inventario y campañas antes de mayo, julio y noviembre; usar febrero para promociones.
 - Limitar descuentos altos: a partir del 30 % el margen cae varios puntos.
-- Reducir la dependencia del canal web y del segmento de miembros.
+- Reducir la dependencia del canal web y del segmento de miembros, y promover dispositivos moviles para llegar a mas clientes.
 
 ## Limitaciones
 
