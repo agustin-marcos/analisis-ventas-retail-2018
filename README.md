@@ -6,7 +6,7 @@ Análisis exploratorio (EDA) de ~51.000 líneas de venta de un comercio online d
 
 📓 Notebook: [`notebooks/01_eda_ventas_retail.ipynb`](notebooks/01_eda_ventas_retail.ipynb)
 
-## Preguntas que busca responder
+## Preguntas que buscan responder
 
 1. ¿Cuánto se vendió y cuán rentable es el negocio?
 2. ¿Qué categorías y productos concentran la ganancia?
